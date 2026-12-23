@@ -1,0 +1,8 @@
+# Solo la pagina y los datos CIFRADOS
+*
+!.gitignore
+!.nojekyll
+!index.html
+!logo.png
+!xlsx.js
+!*.enc
